@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8.0
+# nur für tools/mur_make_counts.py und tests/test_counts.py (np.bitwise_count)
+numpy>=2.0

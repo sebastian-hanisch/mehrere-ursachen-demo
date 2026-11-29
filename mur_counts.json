@@ -1,0 +1,119 @@
+{
+  "quelle": "tools/mur_make_counts.py: alle nicht konstanten monotonen Funktionen, jede einmal (ganzzahlig gezählt)",
+  "stand": "2026-11-28",
+  "n": {
+    "2": {
+      "funktionen": 4,
+      "umkehr": {
+        "butfor/grad": 0,
+        "butfor/shapley": 0,
+        "butfor/banzhaf": 0,
+        "grad/shapley": 0,
+        "grad/banzhaf": 0,
+        "shapley/banzhaf": 0
+      },
+      "unterschied": {
+        "butfor/grad": 0,
+        "butfor/shapley": 0,
+        "butfor/banzhaf": 0,
+        "grad/shapley": 0,
+        "grad/banzhaf": 0,
+        "shapley/banzhaf": 0
+      },
+      "eindeutige_spitze": 2,
+      "satz_spitze_ohne_ausnahme": true,
+      "kleinstes_umkehrbeispiel": null
+    },
+    "3": {
+      "funktionen": 18,
+      "umkehr": {
+        "butfor/grad": 0,
+        "butfor/shapley": 0,
+        "butfor/banzhaf": 0,
+        "grad/shapley": 0,
+        "grad/banzhaf": 0,
+        "shapley/banzhaf": 0
+      },
+      "unterschied": {
+        "butfor/grad": 3,
+        "butfor/shapley": 6,
+        "butfor/banzhaf": 6,
+        "grad/shapley": 3,
+        "grad/banzhaf": 3,
+        "shapley/banzhaf": 0
+      },
+      "eindeutige_spitze": 6,
+      "satz_spitze_ohne_ausnahme": true,
+      "kleinstes_umkehrbeispiel": null
+    },
+    "4": {
+      "funktionen": 166,
+      "umkehr": {
+        "butfor/grad": 0,
+        "butfor/shapley": 0,
+        "butfor/banzhaf": 0,
+        "grad/shapley": 0,
+        "grad/banzhaf": 0,
+        "shapley/banzhaf": 0
+      },
+      "unterschied": {
+        "butfor/grad": 68,
+        "butfor/shapley": 128,
+        "butfor/banzhaf": 128,
+        "grad/shapley": 96,
+        "grad/banzhaf": 96,
+        "shapley/banzhaf": 0
+      },
+      "eindeutige_spitze": 36,
+      "satz_spitze_ohne_ausnahme": true,
+      "kleinstes_umkehrbeispiel": null
+    },
+    "5": {
+      "funktionen": 7579,
+      "umkehr": {
+        "butfor/grad": 0,
+        "butfor/shapley": 0,
+        "butfor/banzhaf": 0,
+        "grad/shapley": 0,
+        "grad/banzhaf": 0,
+        "shapley/banzhaf": 0
+      },
+      "unterschied": {
+        "butfor/grad": 4535,
+        "butfor/shapley": 7445,
+        "butfor/banzhaf": 7445,
+        "grad/shapley": 7060,
+        "grad/banzhaf": 7060,
+        "shapley/banzhaf": 0
+      },
+      "eindeutige_spitze": 570,
+      "satz_spitze_ohne_ausnahme": true,
+      "kleinstes_umkehrbeispiel": null
+    },
+    "6": {
+      "funktionen": 7828352,
+      "umkehr": {
+        "butfor/grad": 0,
+        "butfor/shapley": 0,
+        "butfor/banzhaf": 0,
+        "grad/shapley": 746820,
+        "grad/banzhaf": 609810,
+        "shapley/banzhaf": 0
+      },
+      "unterschied": {
+        "butfor/grad": 4434227,
+        "butfor/shapley": 7823502,
+        "butfor/banzhaf": 7823502,
+        "grad/shapley": 7810585,
+        "grad/banzhaf": 7807405,
+        "shapley/banzhaf": 2540340
+      },
+      "eindeutige_spitze": 41364,
+      "satz_spitze_ohne_ausnahme": true,
+      "kleinstes_umkehrbeispiel": {
+        "minimale_mengen": 3,
+        "eintraege": 7
+      }
+    }
+  }
+}
